@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./public/output.css"/>
+    <style>
+        .triangle {
+            width: 0;
+            height: 0;
+            border-left: 80px solid transparent;
+            border-right: 80px solid transparent;
+            border-bottom: 140px solid gray;
+        }
+    </style>
+</head>
+<body>
+    <div class=" w-full h-screen min-h-screen flex items-center justify-center gb-white">
+        <div class="grid grid-cols-2 gap-16">
+            <div class="triangle"></div>
+            <div class="w-40 h-40 border-8 border-amber-400"></div>
+            <div class="relative w-40 h-40">
+                <span class="absolute w-full h-2 bg-amber-800 rotate-x-45 top-1/2 -translate-y-1/2"></span>
+                <span class="absolute w-full h-2 bg-purple-600 rotate-45 top-1/2 translate-y--1/2 "></span>
+            </div>
+            <div class="w-40 h-40 border-8 border-green-800 rounded-full"></div>
+        </div>
+    </div>
+</body>
+</html>
